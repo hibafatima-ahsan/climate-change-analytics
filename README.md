@@ -168,12 +168,16 @@ This project demonstrates:
 
 ---
 
+## 🚀 Upcoming Features
+
+- Interactive dashboard using Streamlit
+- Climate prediction using Machine Learning
+- Export reports to PDF
+- Live climate dataset integration
+
 # 🌱 Future Improvements
 
-- Interactive dashboard
 - Machine Learning predictions
-- Live climate datasets
-- Climate forecasting
 - Web application using Flask
 - Streamlit Dashboard
 
