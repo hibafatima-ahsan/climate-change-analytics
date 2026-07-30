@@ -1,18 +1,31 @@
 import pandas as pd
-
+import pandas as pd
 
 def load_data(file_path):
-    """
-    Load the climate dataset from a CSV file.
-    """
     try:
         df = pd.read_csv(file_path)
+
+        numeric_columns = [
+            "Year",
+            "CO2_Emissions",
+            "Temperature_Change",
+            "Forest_Area",
+            "Renewable_Energy",
+            "Population",
+            "Air_Quality_Index",
+            "Rainfall",
+            "Average_Temperature"
+        ]
+
+        for column in numeric_columns:
+            df[column] = pd.to_numeric(df[column], errors="coerce")
+
         print("✅ Dataset loaded successfully!\n")
         return df
-    except FileNotFoundError:
-        print("❌ Error: Dataset file not found.")
-        return None
 
+    except FileNotFoundError:
+        print("❌ Dataset not found.")
+        return None
 
 def dataset_info(df):
     """

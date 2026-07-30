@@ -28,10 +28,20 @@ def highest_co2_country(df):
 
     highest = df.loc[df["CO2_Emissions"].idxmax()]
 
-    print("\n🌍 Highest CO₂ Emitting Country")
-    print("-" * 40)
-    print(highest)
+    print("\n" + "=" * 50)
+    print("🌍 HIGHEST CO₂ EMITTING COUNTRY")
+    print("=" * 50)
 
+    print(f"Country              : {highest['Country']}")
+    print(f"Year                 : {highest['Year']}")
+    print(f"CO₂ Emissions        : {highest['CO2_Emissions']} Mt")
+    print(f"Temperature Change   : {highest['Temperature_Change']} °C")
+    print(f"Forest Area          : {highest['Forest_Area']} %")
+    print(f"Renewable Energy     : {highest['Renewable_Energy']} %")
+    print(f"Population           : {highest['Population']} Million")
+    print(f"Air Quality Index    : {highest['Air_Quality_Index']}")
+    print(f"Rainfall             : {highest['Rainfall']} mm")
+    print(f"Average Temperature  : {highest['Average_Temperature']} °C")
 
 def lowest_co2_country(df):
     """
@@ -150,8 +160,7 @@ def country_analysis(df, country_name):
     print(f"🌍 {country_name.upper()} REPORT")
     print("=" * 60)
 
-    print(country)
-
+    print(country.to_string(index=False))
     print("\nStatistics")
 
     print(f"Average CO₂ : {country['CO2_Emissions'].mean():.2f}")
@@ -159,7 +168,6 @@ def country_analysis(df, country_name):
     print(f"Average AQI : {country['Air_Quality_Index'].mean():.2f}")
     print(f"Average Forest Area : {country['Forest_Area'].mean():.2f}")
     print(f"Average Renewable Energy : {country['Renewable_Energy'].mean():.2f}")
-    import os
 
 
 def generate_report(df):

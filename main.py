@@ -19,18 +19,6 @@ from utils import (
     statistical_summary
 )
 
-from analyzer import (
-    basic_analysis,
-    highest_co2_country,
-    lowest_co2_country,
-    renewable_energy_ranking,
-    forest_analysis,
-    air_quality_analysis,
-    temperature_analysis,
-    yearly_analysis,
-    country_analysis
-)
-
 from visualization import (
     plot_co2_trend,
     plot_temperature_trend,

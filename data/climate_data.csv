@@ -1,5 +1,4 @@
 Country,Year,CO2_Emissions,Temperature_Change,Forest_Area,Renewable_Energy,Population,Air_Quality_Index,Rainfall,Average_Temperature
-Country,Year,CO2_Emissions,Temperature_Change,Forest_Area,Renewable_Energy,Population,Air_Quality_Index,Rainfall,Average_Temperature
 Pakistan,2015,180,0.80,2.2,16,189,148,494,22.4
 Pakistan,2016,185,0.83,2.2,17,193,150,505,22.6
 Pakistan,2017,190,0.88,2.3,17,197,152,510,22.8
